@@ -1,0 +1,5 @@
+### [Home](https://github.com/PyvesB/AntiWorldFly/wiki)
+### [Commands](https://github.com/PyvesB/AntiWorldFly/wiki/Commands)
+### [Permissions](https://github.com/PyvesB/AntiWorldFly/wiki/Permissions)
+### [Installation](https://github.com/PyvesB/AntiWorldFly/wiki/Installation)
+### [Updating](https://github.com/PyvesB/AntiWorldFly/wiki/Updating-the-plugin)
