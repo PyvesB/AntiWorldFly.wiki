@@ -1,4 +1,4 @@
-**This page is a work in progress. You have been warned.**
+# **This page is a work in progress.**
 
 This page explains what all of the bits of the configuration file do.
 
