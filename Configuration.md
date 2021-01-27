@@ -8,6 +8,7 @@ The main configuration file can be found at [this link](https://github.com/Pyves
 ### General settings
 * [`antiFlyWorlds`]()
 * [`otherBlockedCommands`]()
+* [`elytraDisabled`]()
 * [`chatMessage`]()
 * [`titleMessage`]()
 * [`antiFlyCreative`]()
