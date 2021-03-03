@@ -1,4 +1,4 @@
-# Changes introduced in v2.4
+# For versions v2.4 and above
 | **Permission Node** 	                | Description                                       	
 |---------------------	                |---------------------------------------------------
 | `antiworldfly.use`   	                | Allows the player to use administrative commands.
@@ -8,7 +8,7 @@
 | `antiworldfly.elytra.<world>`         | Allows the player to use the elytra in a specified blocked world.
 | `antiworldfly.*`     	                | Grants all permissions to the player.    
 
-# For versions <2.3.12
+# For versions below 2.3.12
 The below perms only apply to versions 2.0 - 2.3.12
 | **Permission Node** 	| Description                                       	
 |---------------------	|---------------------------------------------------
