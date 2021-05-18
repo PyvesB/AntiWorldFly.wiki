@@ -6,11 +6,11 @@ The main configuration file can be found at [this link](https://github.com/Pyves
 
 # Index
 ### General settings
-* [`antiFlyWorlds`]()
-* [`otherBlockedCommands`]()
-* [`elytraDisabled`]()
-* [`chatMessage`]()
-* [`titleMessage`]()
+* [`antiFlyWorlds`](https://github.com/PyvesB/AntiWorldFly/wiki/Configuration#antiflyworlds)
+* [`otherBlockedCommands`](https://github.com/PyvesB/AntiWorldFly/wiki/Configuration#otherblockedcommands)
+* [`elytraDisabled`](https://github.com/PyvesB/AntiWorldFly/wiki/Configuration#elytradisabled)
+* [`chatMessage`](https://github.com/PyvesB/AntiWorldFly/wiki/Configuration#chatmessage)
+* [`titleMessage`](https://github.com/PyvesB/AntiWorldFly/wiki/Configuration#titlemessage)
 * [`antiFlyCreative`]()
 * [`notifyNotFlying`]()
 * [`toggleFlyingInNonBlockedWorlds`]()
