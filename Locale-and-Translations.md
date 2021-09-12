@@ -14,6 +14,7 @@ Below is a list of official translation files
 | French   	| [/src/main/resources/lang-FR.yml](https://github.com/PyvesB/AntiWorldFly/blob/master/src/main/resources/lang-FR.yml) 	|
 | Russian  	| [/src/main/resources/lang-RU.yml](https://github.com/PyvesB/AntiWorldFly/blob/master/src/main/resources/lang-RU.yml) 	|
 | Finnish  	| [/src/main/resources/lang-FI.yml](https://github.com/PyvesB/AntiWorldFly/blob/master/src/main/resources/lang-FI.yml) 	|
+| German  	| [/src/main/resources/lang-DE.yml](https://github.com/PyvesB/AntiWorldFly/blob/master/src/main/resources/lang-DE.yml) 	
 
 1. Download the file or copy it to your clipboard.
 2. Locate the folder `plugins/AntiWorldFly/` within your server
