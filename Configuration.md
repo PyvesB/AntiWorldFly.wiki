@@ -11,12 +11,12 @@ The main configuration file can be found at [this link](https://github.com/Pyves
 * [`elytraDisabled`](https://github.com/PyvesB/AntiWorldFly/wiki/Configuration#elytradisabled)
 * [`chatMessage`](https://github.com/PyvesB/AntiWorldFly/wiki/Configuration#chatmessage)
 * [`titleMessage`](https://github.com/PyvesB/AntiWorldFly/wiki/Configuration#titlemessage)
-* [`antiFlyCreative`]()
-* [`notifyNotFlying`]()
-* [`toggleFlyingInNonBlockedWorlds`]()
-* [`icon`]()
-* [`languageFileName`]()
-* [`checkForUpdate`]()
+* [`antiFlyCreative`](https://github.com/PyvesB/AntiWorldFly/wiki/Configuration#antiflycreative)
+* [`notifyNotFlying`](https://github.com/PyvesB/AntiWorldFly/wiki/Configuration#notifynotflying)
+* [`toggleFlyingInNonBlockedWorlds`](https://github.com/PyvesB/AntiWorldFly/wiki/Configuration#toggleflyinginnonblockedworlds)
+* [`icon`](https://github.com/PyvesB/AntiWorldFly/wiki/Configuration#icon)
+* [`languageFileName`](https://github.com/PyvesB/AntiWorldFly/wiki/Configuration#languagefilename)
+* [`checkForUpdate`](https://github.com/PyvesB/AntiWorldFly/wiki/Configuration#checkforupdate)
 
 ***
 
@@ -78,5 +78,5 @@ Name of the language file to use. Read: https://github.com/PyvesB/AntiWorldFly/w
 
 ***
 
-### `checkForUpdate```
+### `checkForUpdate`
 Determines whether the plugin should check for updates on startup. Will notify an OP when they join the server.
