@@ -50,3 +50,33 @@ Enable or disable title screen messages when joining a world.
 **Disable if running Minecraft 1.7.**
 
 ***
+
+### `antiFlyCreative`
+Enable or disable flight blocking while a player is in creative mode
+
+***
+
+### `notifyNotFlying`
+Notify a player when entering a world in which flying is blocked even if they are not flying
+
+***
+
+### `toggleFlyingInNonBlockedWorlds`
+A player entering a world not listed in antiFlyWorlds will have flying enabled and automatically start flying if not on the ground.
+
+The player must have either antiworldfly.fly or essentials.fly permissions for this feature to be effective.
+
+***
+
+### `icon`
+The icon the plugin uses. May be disabled by setting to ''
+
+***
+
+### `languageFileName`
+Name of the language file to use. Read: https://github.com/PyvesB/AntiWorldFly/wiki/Locale-and-Translations
+
+***
+
+### `checkForUpdate```
+Determines whether the plugin should check for updates on startup. Will notify an OP when they join the server.
