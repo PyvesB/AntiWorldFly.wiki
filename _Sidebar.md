@@ -1,15 +1,11 @@
 # Contents
-* [Home](https://github.com/Sidpatchy/RomeBot/wiki)
-
-## Getting Started
-* [Installation]()
-* [Updating]()
-
+* [Home](https://github.com/PyvesB/AntiWorldFly/wiki)
 ## Usage
-* [Commands]()
-* [Configuration]()
+* [Commands](https://github.com/PyvesB/AntiWorldFly/wiki/Commands)
+* [Permissions](https://github.com/PyvesB/AntiWorldFly/wiki/Permissions)
+* [Configuration](https://github.com/PyvesB/AntiWorldFly/wiki/Configuration)
+* [Locale and Translations](https://github.com/PyvesB/AntiWorldFly/wiki/Locale-and-Translations)
 
 ## Other
-* [Contributing]()
-* [RomeBot v1 legacy index]()
-* [RomeBot v2 legacy index]()
+* [Installation](https://github.com/PyvesB/AntiWorldFly/wiki/Installation)
+* [Updating](https://github.com/PyvesB/AntiWorldFly/wiki/Updating-the-plugin)
