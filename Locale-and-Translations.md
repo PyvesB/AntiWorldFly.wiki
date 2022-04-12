@@ -7,14 +7,15 @@ I and everyone who uses this are grateful for any help! <3
 
 # Using official translations
 Below is a list of official translation files
-| Language 	| Location                                                                                                             	|
-|----------	|----------------------------------------------------------------------------------------------------------------------	|
-| English  	| [/src/main/resources/lang.yml](https://github.com/PyvesB/AntiWorldFly/blob/master/src/main/resources/lang.yml)       	|
-| Spanish  	| [/src/main/resources/lang-ES.yml](https://github.com/PyvesB/AntiWorldFly/blob/master/src/main/resources/lang-ES.yml) 	|
-| French   	| [/src/main/resources/lang-FR.yml](https://github.com/PyvesB/AntiWorldFly/blob/master/src/main/resources/lang-FR.yml) 	|
-| Russian  	| [/src/main/resources/lang-RU.yml](https://github.com/PyvesB/AntiWorldFly/blob/master/src/main/resources/lang-RU.yml) 	|
-| Finnish  	| [/src/main/resources/lang-FI.yml](https://github.com/PyvesB/AntiWorldFly/blob/master/src/main/resources/lang-FI.yml) 	|
-| German  	| [/src/main/resources/lang-DE.yml](https://github.com/PyvesB/AntiWorldFly/blob/master/src/main/resources/lang-DE.yml) 	
+| Language | Location                                                                                                             |
+|----------|----------------------------------------------------------------------------------------------------------------------|
+| English  | [/src/main/resources/lang.yml](https://github.com/PyvesB/AntiWorldFly/blob/master/src/main/resources/lang.yml)       |
+| Spanish  | [/src/main/resources/lang-ES.yml](https://github.com/PyvesB/AntiWorldFly/blob/master/src/main/resources/lang-ES.yml) |
+| French   | [/src/main/resources/lang-FR.yml](https://github.com/PyvesB/AntiWorldFly/blob/master/src/main/resources/lang-FR.yml) |
+| Russian  | [/src/main/resources/lang-RU.yml](https://github.com/PyvesB/AntiWorldFly/blob/master/src/main/resources/lang-RU.yml) |
+| Finnish  | [/src/main/resources/lang-FI.yml](https://github.com/PyvesB/AntiWorldFly/blob/master/src/main/resources/lang-FI.yml) |
+| German   | [/src/main/resources/lang-DE.yml](https://github.com/PyvesB/AntiWorldFly/blob/master/src/main/resources/lang-DE.yml) |
+| Czech    | [/src/main/resources/lang-CS.yml](https://github.com/PyvesB/AntiWorldFly/blob/master/src/main/resources/lang-CS.yml) |
 
 1. Download the file or copy it to your clipboard.
 2. Locate the folder `plugins/AntiWorldFly/` within your server
