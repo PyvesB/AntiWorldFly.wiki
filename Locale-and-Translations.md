@@ -3,6 +3,8 @@ All in-game messages are able to be customized!
 # Contributing
 If you create or improve a translation and would like to contribute it to the project you can do so by creating a pull request here on GitHub.
 
+AntiWorldFly is available on [transifex](https://www.transifex.com/sidpatchy/antiworldfly/). It's a great place to start if you're unfamiliar with GitHub.
+
 I and everyone who uses this are grateful for any help! <3
 
 # Using official translations
