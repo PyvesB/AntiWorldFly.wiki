@@ -3,7 +3,9 @@ All in-game messages are able to be customized!
 # Contributing
 If you create or improve a translation and would like to contribute it to the project you can do so by creating a pull request here on GitHub.
 
-AntiWorldFly is available on [transifex](https://www.transifex.com/sidpatchy/antiworldfly/). It's a great place to start if you're unfamiliar with GitHub.
+AntiWorldFly is available on [transifex](https://www.transifex.com/sidpatchy/antiworldfly/). It's a great place to start if you're unfamiliar with GitHub. If there's a language you'd like added to transifex, open an issue and/or request it on the transifex project page.
+
+I go through the bStats data occasionally to identify countries with large AWF user bases and add common languages to remove additional barriers for translation.
 
 I and everyone who uses this are grateful for any help! <3
 
